@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou o Victor Castro
 
-<!--
-**VictorAntunesCastro/VictorAntunesCastro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crio sites simples, rápidos e profissionais para pequenos negócios que vendem pelo Instagram e WhatsApp.
 
-Here are some ideas to get you started:
+- Estudante de Sistemas de Informação na UFF
+- Estagiário de Transformação Digital na B. Braun
+- Fundador da marca OCCAN, com site próprio publicado: occan.com.br
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+- **Site da OCCAN** — página de produto com venda assistida por WhatsApp, em Astro e TypeScript.
+- **Projeto Aurale Web** — plataforma com catálogo e sistema de orçamentos para negócio de festas.
+- **dIABot** — aplicativo em React Native e TypeScript para monitoramento de diabetes e saúde bucal.
+
+## Tecnologias
+TypeScript · JavaScript · HTML · CSS · React · React Native · Python · Django · Power Platform
+
+## Contato
+LinkedIn: linkedin.com/in/victorantunescastro
+E-mail: viantunes@id.uff.br
