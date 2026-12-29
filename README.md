@@ -4,16 +4,18 @@ Crio sites simples, rápidos e profissionais para pequenos negócios que vendem 
 
 - Estudante de Sistemas de Informação na UFF
 - Estagiário de Transformação Digital na B. Braun
-- Fundador da marca OCCAN, com site próprio publicado: occan.com.br
+- Fundador da marca OCCAN, com site próprio publicado: [occan.com.br](https://occan.com.br)
+
+## O que eu entrego
+Site de uma página com serviços, fotos, botão de WhatsApp e mapa, com domínio próprio e hospedagem gratuita. Entrega em até 5 dias úteis, escopo e prazo fechados, com uma rodada de ajustes incluída.
 
 ## Projetos em destaque
-- **Site da OCCAN** — página de produto com venda assistida por WhatsApp, em Astro e TypeScript.
-- **Projeto Aurale Web** — plataforma com catálogo e sistema de orçamentos para negócio de festas.
-- **dIABot** — aplicativo em React Native e TypeScript para monitoramento de diabetes e saúde bucal.
+- **[Site da OCCAN](https://occan.com.br)** — página de produto com venda assistida por WhatsApp, em Astro e TypeScript.
+- **[Projeto Aurale Web](https://github.com/VictorAntunesCastro/projeto-aurale-web)** — plataforma com catálogo e sistema de orçamentos para negócio de festas.
+- **[dIABot](https://github.com/VictorAntunesCastro/diabot)** — aplicativo em React Native e TypeScript para monitoramento de diabetes e saúde bucal.
 
 ## Tecnologias
-TypeScript · JavaScript · HTML · CSS · React · React Native · Python · Django · Power Platform
+TypeScript · JavaScript · HTML · CSS · React · React Native · Astro · Python · Django · Power Platform
 
 ## Contato
-LinkedIn: linkedin.com/in/victorantunescastro
-E-mail: viantunes@id.uff.br
+[LinkedIn](https://www.linkedin.com/in/victorantunescastro) · viantunes@id.uff.br
